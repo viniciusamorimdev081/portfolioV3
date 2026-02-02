@@ -112,7 +112,7 @@
             </nav>
 
             <!-- CTA Button -->
-            <a href="#contato" class="hidden md:flex items-center gap-2 bg-brand-green text-brand-dark px-6 py-2.5 rounded-full font-bold hover:bg-white hover:shadow-neon transition-all duration-300 transform hover:-translate-y-0.5 text-sm">
+            <a href="https://wa.me/5515996185655?text=Eu%20quero%20uma%20pagina%20que%20converte" class="hidden md:flex items-center gap-2 bg-brand-green text-brand-dark px-6 py-2.5 rounded-full font-bold hover:bg-white hover:shadow-neon transition-all duration-300 transform hover:-translate-y-0.5 text-sm">
                 Solicitar Orçamento <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
 
@@ -166,7 +166,7 @@
                     <a href="#portfolio" class="bg-brand-green text-brand-dark px-8 py-4 rounded-lg font-bold text-center hover:bg-white hover:shadow-neon transition-all duration-300">
                         Ver Portfolio
                     </a>
-                    <a href="#contato" class="px-8 py-4 rounded-lg font-bold text-center border border-white/20 hover:border-brand-green hover:text-brand-green transition-all duration-300 flex items-center justify-center gap-2">
+                    <a href="https://wa.me/5515996185655?text=Eu%20quero%20uma%20pagina%20que%20converte" class="px-8 py-4 rounded-lg font-bold text-center border border-white/20 hover:border-brand-green hover:text-brand-green transition-all duration-300 flex items-center justify-center gap-2">
                         <i data-lucide="message-circle" class="w-5 h-5"></i>
                         Falar no WhatsApp
                     </a>
@@ -464,7 +464,7 @@
             </p>
 
             <div class="max-w-md mx-auto bg-brand-card border border-white/10 p-8 rounded-2xl shadow-2xl">
-                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Este é um formulário de demonstração. Configure seu backend ou Formspree aqui.');">
+                <form class="space-y-4" onsubmit="event.preventDefault();">
                     <div>
                         <input type="text" placeholder="Seu Nome" class="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-green focus:ring-1 focus:ring-brand-green transition-all">
                     </div>
@@ -480,7 +480,7 @@
                             <option>Lançamento Completo</option>
                         </select>
                     </div>
-                    <button type="submit" class="w-full bg-brand-green text-brand-dark font-bold py-4 rounded-lg hover:bg-white transition-colors duration-300">
+                    <button id="btnForm" class="w-full bg-brand-green text-brand-dark font-bold py-4 rounded-lg hover:bg-white transition-colors duration-300">
                         Solicitar Orçamento
                     </button>
                 </form>
@@ -491,7 +491,7 @@
                     <div class="h-px bg-white/10 flex-1"></div>
                 </div>
 
-                <a href="#" class="mt-6 flex items-center justify-center gap-2 w-full border border-green-500/30 text-green-500 font-bold py-3 rounded-lg hover:bg-green-500/10 transition-all">
+                <a href="https://wa.me/5515996185655?text=Eu%20quero%20uma%20pagina%20que%20converte" class="mt-6 flex items-center justify-center gap-2 w-full border border-green-500/30 text-green-500 font-bold py-3 rounded-lg hover:bg-green-500/10 transition-all">
                     <i data-lucide="phone" class="w-4 h-4"></i>
                     Chamar no WhatsApp
                 </a>
@@ -512,7 +512,7 @@
                 &copy; 2024 Todos os direitos reservados.
             </div>
             <div class="flex gap-6">
-                <a href="#" class="text-gray-400 hover:text-brand-green transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="https://www.instagram.com/o.viniciusamorim/" class="text-gray-400 hover:text-brand-green transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
                 <a href="#" class="text-gray-400 hover:text-brand-green transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
                 <a href="#" class="text-gray-400 hover:text-brand-green transition-colors"><i data-lucide="github" class="w-5 h-5"></i></a>
             </div>
@@ -577,6 +577,12 @@
         projetoVslMario.addEventListener('click', () => {
             window.location = 'https://viniciusamorimdev081.github.io/VslMario/';
         });
+
+        //evento brn form
+        const btnForm = document.querySelector('#btnForm');
+        btnForm.addEventListener('click', () => {
+            window.location = 'https://wa.me/5515996185655?text=Eu%20quero%20uma%20pagina%20que%20converte'
+        })
 
 
 
